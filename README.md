@@ -312,6 +312,10 @@ Verified 2026-12-07 against TV Tools 2.2.6, atvTools 1.3.2 Android / 1.7.1 iOS a
 2. In **Developer Options**, turn on **ADB debugging**.
 3. Connect in TV Tools using port `5555` and accept the debugging prompt on the TV.
 
+**Why can't TV Tools find my TV, or why does it keep disconnecting?**
+
+Connect your phone and TV to the same Wi-Fi network. Some phone hotspots and guest networks isolate devices even when they share one network. Try your regular home Wi-Fi. If your own router has AP or client isolation enabled, use a trusted network where devices can talk to each other. Once both devices are connected, check that debugging is still on and select the TV again in TV Tools. If needed, follow the pairing steps above again.
+
 <a name="-privacy--security"></a>
 
 <a name="privacy-and-security"></a>

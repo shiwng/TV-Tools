@@ -314,7 +314,7 @@ Verified 2026-12-07 against TV Tools 2.2.6, atvTools 1.3.2 Android / 1.7.1 iOS a
 
 **Why can't TV Tools find my TV, or why does it keep disconnecting?**
 
-Connect your phone and TV to the same Wi-Fi network. Some phone hotspots and guest networks isolate devices even when they share one network. Try your regular home Wi-Fi. If your own router has AP or client isolation enabled, use a trusted network where devices can talk to each other. Once both devices are connected, check that debugging is still on and select the TV again in TV Tools. If needed, follow the pairing steps above again.
+Connect your phone and TV to the same Wi-Fi network. Some phone hotspots and guest networks isolate devices even when they share one network. Try your regular home Wi-Fi. If your own router has AP or client isolation enabled, use a trusted network where devices can talk to each other. Once both devices are connected, check that debugging is still on and select the TV again in TV Tools. If discovery still does not find the TV, use **Add IP** (or **Add device by IP** in the menu), enter the TV's IP address and port (usually `5555`), and connect. If needed, follow the pairing steps above again.
 
 <a name="-privacy--security"></a>
 
